@@ -1,12 +1,12 @@
 module github.com/KevinSJ/rss-to-podcast
 
-go 1.24.0
+go 1.25.0
 
 require (
 	cloud.google.com/go/texttospeech v1.16.0
 	github.com/mmcdole/gofeed v1.3.0
 	golang.org/x/exp v0.0.0-20251209150349-8475f28825e9
-	golang.org/x/sync v0.19.0
+	golang.org/x/sync v0.21.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
